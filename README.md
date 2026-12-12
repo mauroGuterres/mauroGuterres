@@ -27,7 +27,7 @@ My main focus is the .NET ecosystem, backend development, software architecture 
 
 **Data & messaging**
 
-![Data](https://skillicons.dev/icons?i=postgres,redis,rabbitmq,kafka) 
+![Data](https://skillicons.dev/icons?i=postgres,redis,rabbitmq) 
 
 SQL Server · Entity Framework Core
 
