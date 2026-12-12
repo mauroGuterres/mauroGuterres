@@ -27,7 +27,7 @@ My main focus is the .NET ecosystem, backend development, software architecture 
 
 **Data & messaging**
 
-![Data](https://go-skill-icons.vercel.app/api/icons?i=sqlserver,postgres,redis,rabbitmq,kafka)
+![Data](https://go-skill-icons.vercel.app/api/icons?i=sqlserver,postgres,redis,rabbitmq)
 
 Entity Framework Core
 
