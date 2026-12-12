@@ -19,21 +19,21 @@ My main focus is the .NET ecosystem, backend development, software architecture 
 
 **Backend**
 
-![Backend](https://skillicons.dev/icons?i=cs,dotnet,py)
+![Backend](https://go-skill-icons.vercel.app/api/icons?i=cs,dotnet,py)
 
 **Frontend**
 
-![Frontend](https://skillicons.dev/icons?i=angular,vue,ts,js,html,css)
+![Frontend](https://go-skill-icons.vercel.app/api/icons?i=angular,vue,ts,js,html,css)
 
 **Data & messaging**
 
-![Data](https://skillicons.dev/icons?i=mssqlserver,postgres,redis,rabbitmq) 
+![Data](https://go-skill-icons.vercel.app/api/icons?i=sqlserver,postgres,redis,rabbitmq,kafka)
 
-SQL Server · Entity Framework Core
+Entity Framework Core
 
 **Cloud & DevOps**
 
-![DevOps](https://skillicons.dev/icons?i=docker,kubernetes,aws,azure,git,githubactions,gitlab,linux)
+![DevOps](https://go-skill-icons.vercel.app/api/icons?i=docker,kubernetes,aws,azure,git,githubactions,gitlab,linux)
 
 ## Engineering interests
 
