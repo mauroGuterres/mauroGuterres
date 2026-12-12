@@ -33,7 +33,7 @@ Entity Framework Core
 
 **Cloud & DevOps**
 
-![DevOps](https://go-skill-icons.vercel.app/api/icons?i=docker,kubernetes,aws,azure,git,githubactions,gitlab,linux)
+![DevOps](https://go-skill-icons.vercel.app/api/icons?i=docker,kubernetes,aws,git,githubactions,gitlab,linux)
 
 ## Engineering interests
 
