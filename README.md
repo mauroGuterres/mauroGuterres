@@ -19,7 +19,7 @@ My main focus is the .NET ecosystem, backend development, software architecture 
 
 **Backend**
 
-![Backend](https://go-skill-icons.vercel.app/api/icons?i=cs,dotnet,py)
+![Backend](https://go-skill-icons.vercel.app/api/icons?i=cs,dotnet,py,dapper)
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/entityframeworkcore/entityframeworkcore-original.svg" width="48" height="48" alt="Entity Framework Core" />
 
 **Frontend**
