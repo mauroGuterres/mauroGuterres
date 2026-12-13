@@ -28,8 +28,8 @@ My main focus is the .NET ecosystem, backend development, software architecture 
 **Data & messaging**
 
 ![Data](https://go-skill-icons.vercel.app/api/icons?i=mysql,sqlserver,postgres,redis,rabbitmq)
-
-Entity Framework Core
+<img src="https://go-skill-icons.vercel.app/api/icons?i=cs,dotnet" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/entityframeworkcore/entityframeworkcore-original.svg" width="48" height="48" alt="Entity Framework Core" />
 
 **Cloud & DevOps**
 
